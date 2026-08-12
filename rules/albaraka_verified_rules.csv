@@ -1,0 +1,16 @@
+rule_id,category,customer_type,product,field,operator,value,unit,source_id,page,status
+AB_SAL_001,employment,Salaried,Auto Finance,minimum_total_employment,>=,2,years,ALBARAKA_001,3,VERIFIED
+AB_SAL_002,employment,Salaried,Auto Finance,minimum_current_employer_tenure,>=,6,months,ALBARAKA_001,3,VERIFIED
+AB_SAL_003,income,Salaried,Auto Finance,minimum_monthly_income,>=,35000,PKR,ALBARAKA_001,3,VERIFIED
+AB_SAL_004,age,Salaried,Auto Finance,minimum_age,>=,22,years,ALBARAKA_001,3,VERIFIED
+AB_SAL_005,age,Salaried,Auto Finance,maximum_age_at_maturity,<=,62,years,ALBARAKA_001,3,VERIFIED
+AB_SEP_001,employment,SEP / Businessperson,Auto Finance,minimum_business_experience,>=,3,years,ALBARAKA_001,3,VERIFIED
+AB_SEP_002,age,SEP / Businessperson,Auto Finance,minimum_age,>=,22,years,ALBARAKA_001,3,VERIFIED
+AB_SEP_003,age,SEP / Businessperson,Auto Finance,maximum_age_at_maturity,<=,65,years,ALBARAKA_001,3,VERIFIED
+AB_SEP_004,income,SEP / Businessperson,Auto Finance,minimum_monthly_income,>=,50000,PKR,ALBARAKA_001,3,VERIFIED
+AB_DBR_001,debt_burden,all,Auto Finance,maximum_dbr_income_up_to_50000,<=,40,percent,ALBARAKA_001,3,VERIFIED
+AB_DBR_002,debt_burden,all,Auto Finance,maximum_dbr_income_50001_plus,<=,50,percent,ALBARAKA_001,3,VERIFIED
+AB_TEN_001,tenure,all,Auto Finance,allowed_tenure_months,in,"24,36,48,60",months,ALBARAKA_001,3,VERIFIED
+AB_SD_001,security_deposit,all,New Vehicle,minimum_security_deposit,>=,15,percent,ALBARAKA_001,3,VERIFIED
+AB_SD_002,security_deposit,all,Used Vehicle,minimum_security_deposit,>=,25,percent,ALBARAKA_001,3,VERIFIED
+AB_SD_003,security_deposit,all,Imported Vehicle,minimum_security_deposit,>=,30,percent,ALBARAKA_001,3,VERIFIED

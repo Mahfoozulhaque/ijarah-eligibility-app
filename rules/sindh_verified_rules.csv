@@ -1,0 +1,4 @@
+rule_id,category,customer_type,product,field,operator,value,unit,source_id,page,status
+SINDH_TEN_001,tenure,all,Saadat Ijarah,minimum_tenure_months,>=,12,months,SINDH_001,12,VERIFIED
+SINDH_TEN_002,tenure,all,Saadat Ijarah,maximum_tenure_months,<=,84,months,SINDH_001,12,VERIFIED
+SINDH_SD_001,security_deposit,all,Saadat Ijarah,minimum_security_deposit,>=,10,percent,SINDH_001,12,VERIFIED

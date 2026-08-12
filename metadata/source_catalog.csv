@@ -1,0 +1,6 @@
+source_id,label,eligibility_available,source_type,assessment
+ALBARAKA_001,Al Baraka Bank,True,Bank Product Program,Verified eligibility rules available
+BOP_001,Bank of Punjab,True,Bank Product Program,Verified eligibility rules available
+MEEZAN_001,Meezan Bank,False,Ijarah Product Guide,Reviewed; no explicit retail applicant eligibility thresholds verified in the available source
+SINDH_001,Sindh Bank,True,Ijarah Product Manual,Verified eligibility rules available
+SBP_001,SBP Regulatory Rules,True,Prudential Regulations,Verified regulatory constraints available

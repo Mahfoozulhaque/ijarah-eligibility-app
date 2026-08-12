@@ -1,0 +1,7 @@
+source_id,authority,institution,product,document_title,filename,source_type,purpose,eligibility_use,status
+AAOIFI_001,AAOIFI,AAOIFI,Ijarah,AAOIFI Shariah Standards,AAOIFI_Shariah_Standards.pdf,Shariah Standard,Shariah Knowledge,No,COLLECTED
+SBP_001,State Bank of Pakistan,SBP,Consumer Finance,Prudential Regulations for Consumer Financing,SBP_Prudential_Regulations_Consumer_Financing.pdf,Regulation,Regulatory Knowledge,No,COLLECTED
+MEEZAN_001,Meezan Bank,Meezan Bank,Car Ijarah,Car Ijarah,Meezan_Car_Ijarah_Product.pdf,Official Product Page,Product + Eligibility,Yes,COLLECTED
+ALBARAKA_001,Al Baraka Bank,Al Baraka Bank,Carsaaz,Al Baraka Carsaaz,Al_Baraka_Carsaaz_Product.pdf,Official Product Page,Product + Eligibility,Yes,COLLECTED
+BOP_001,Bank of Punjab,Taqwa Islamic,Roshan Apni Car,Taqwa Roshan Apni Car,BOP_Taqwa_Roshan_Apni_Car.pdf,Official Product Page,Product + Eligibility,"Yes, product-specific",COLLECTED
+SINDH_001,Sindh Bank,Saadat Islamic Banking,Islamic Products,Saadat Islamic Products,Sindh_Bank_Saadat_Islamic_Products.pdf,Official Product Page,Product/Shariah Knowledge,To Verify,COLLECTED

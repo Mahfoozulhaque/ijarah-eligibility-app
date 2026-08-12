@@ -1,0 +1,6 @@
+rule_id,category,customer_type,product,field,operator,value,unit,source_id,page,status
+SBP_DBR_001,debt_burden,all,Consumer Financing,maximum_dbr,<=,50,percent,SBP_001,17,VERIFIED
+SBP_AUTO_001,tenure,all,Auto Financing,maximum_tenure_months,<=,84,months,SBP_001,24,VERIFIED
+SBP_AUTO_002,down_payment,all,Auto Financing,minimum_down_payment,>=,15,percent,SBP_001,24,VERIFIED
+SBP_AUTO_003,vehicle_age,all,Used Vehicle Financing,maximum_vehicle_age_at_financing,<=,9,years,SBP_001,25,VERIFIED
+SBP_AUTO_004,vehicle_age,all,Used Vehicle Financing,maximum_vehicle_age_at_maturity,<=,12,years,SBP_001,25,VERIFIED

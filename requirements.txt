@@ -1,0 +1,6 @@
+pandas
+ipywidgets
+
+pytest
+
+streamlit

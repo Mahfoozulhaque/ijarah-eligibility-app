@@ -1,0 +1,27 @@
+rule_id,category,customer_type,product,field,operator,value,unit,source_id,page,status
+BOP_RV_001,tenure,all,Residual Value Financing,allowed_tenure_months,in,"12,24,36,48,60",months,BOP_001,75,VERIFIED
+BOP_RV_002,security_deposit,all,Residual Value Financing,minimum_security_deposit,>=,30,percent,BOP_001,75,VERIFIED
+BOP_RV_003,residual_value,all,Residual Value Financing,maximum_residual_value,<=,40,percent,BOP_001,75,VERIFIED
+BOP_DBR_001,debt_burden,all,Auto Financing,maximum_dbr,<=,40,percent,BOP_001,20,VERIFIED
+BOP_SAL_001,age,Salaried,Auto Financing,minimum_application_age,>=,21,years,BOP_001,14,VERIFIED
+BOP_SAL_PERM_001,employment,Salaried - Permanent,Auto Financing,minimum_job_experience,>=,1,years,BOP_001,14,VERIFIED
+BOP_SAL_PERM_002,income,Salaried - Permanent,Auto Financing,minimum_gross_monthly_income,>=,32000,PKR,BOP_001,14,VERIFIED
+BOP_SAL_CONT_001,employment,Salaried - Contractual,Auto Financing,minimum_job_experience,>=,2,years,BOP_001,14,VERIFIED
+BOP_SAL_CONT_002,income,Salaried - Contractual,Auto Financing,minimum_gross_monthly_income,>=,40000,PKR,BOP_001,14,VERIFIED
+BOP_SEPSEB_001,age,SEP/SEB,Auto Financing,minimum_application_age,>=,21,years,BOP_001,14,VERIFIED
+BOP_SEPSEB_002,age,SEP/SEB,Auto Financing,maximum_application_age,<=,65,years,BOP_001,14,VERIFIED
+BOP_SEPSEB_003,business,SEP/SEB,Auto Financing,minimum_business_tenure,>=,1,years,BOP_001,14,VERIFIED
+BOP_SEPSEB_004,income,SEP/SEB,Auto Financing,minimum_monthly_income,>=,50000,PKR,BOP_001,14,VERIFIED
+BOP_AGRI_001,age,Agriculturist / Rental Income,Auto Financing,minimum_application_age,>=,21,years,BOP_001,14,VERIFIED
+BOP_AGRI_002,age,Agriculturist / Rental Income,Auto Financing,maximum_application_age,<=,65,years,BOP_001,14,VERIFIED
+BOP_AGRI_003,business,Agriculturist / Rental Income,Auto Financing,minimum_agriculture_experience,>=,1,years,BOP_001,14,VERIFIED
+BOP_AGRI_004,income,Agriculturist / Rental Income,Auto Financing,minimum_monthly_income,>=,50000,PKR,BOP_001,15,VERIFIED
+BOP_SENIOR_001,age,Senior Citizen / Pensioner,Auto Financing,maximum_age_at_maturity,<=,70,years,BOP_001,15,VERIFIED
+BOP_SENIOR_002,income,Senior Citizen / Pensioner,Auto Financing,minimum_monthly_pension,>=,40000,PKR,BOP_001,15,VERIFIED
+BOP_SENIOR_003,income,Senior Citizen / Pensioner,Auto Financing,minimum_monthly_other_income,>=,50000,PKR,BOP_001,15,VERIFIED
+BOP_NRP_001,age,Dependent of NRP,Auto Financing,minimum_application_age,>=,21,years,BOP_001,15,VERIFIED
+BOP_NRP_002,age,Dependent of NRP,Auto Financing,maximum_application_age,<=,60,years,BOP_001,15,VERIFIED
+BOP_NRP_003,age,Dependent of NRP,Auto Financing,maximum_age_at_maturity,<=,65,years,BOP_001,15,VERIFIED
+BOP_XSELL_001,relationship,Branch Banking / X-Sell,Auto Financing,existing_salaried_branch_banking_relationship,==,Yes,boolean,BOP_001,15,VERIFIED
+BOP_XSELL_002,relationship,Branch Banking / X-Sell,Auto Financing,existing_sep_seb_branch_banking_relationship,==,Yes,boolean,BOP_001,15,VERIFIED
+BOP_XSELL_003,relationship,Branch Banking / X-Sell,Auto Financing,mature_or_xsell_customer,==,Yes,boolean,BOP_001,15,VERIFIED
